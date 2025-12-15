@@ -3,11 +3,11 @@ import csv
 import json
 from datetime import datetime
 
-# Crear directorio para almacenar archivos
+
 directorio = Path("mis_datos")
 directorio.mkdir(exist_ok=True)
 
-# Archivo de texto plano
+
 archivo_txt = directorio / "ejemplo.txt"
 contenido_txt = "Hola, este es un archivo de texto.\nSegunda línea de ejemplo."
 archivo_txt.write_text(contenido_txt)
@@ -19,7 +19,7 @@ try:
 except FileNotFoundError:
     print("El archivo de texto no existe.")
 
-# Archivo CSV
+
 archivo_csv = directorio / "datos.csv"
 campos = ["Nombre", "Edad", "Ciudad"]
 datos = [
@@ -39,7 +39,7 @@ with open(archivo_csv, mode="r", encoding="utf-8") as f:
     for fila in reader:
         print(fila)
 
-# Archivo JSON
+
 archivo_json = directorio / "datos.json"
 datos_json = {
     "empresa": "TechCorp",
@@ -57,7 +57,7 @@ with open(archivo_json, "r", encoding="utf-8") as f:
     print("\nContenido del archivo JSON:")
     print(contenido_json)
 
-# Información de archivos
+
 print("\nArchivos en 'mis_datos':")
 for archivo in directorio.glob("*.*"):
     print(f"- {archivo.name} | Tamaño: {archivo.stat().st_size} bytes | Modificado: {datetime.fromtimestamp(archivo.stat().st_mtime)}")

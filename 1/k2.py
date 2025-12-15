@@ -1,13 +1,13 @@
-numero1 = 15      # int: número entero
-numero2 = 4.5     # float: número decimal
-numero3 = 10      # int: otro entero
-suma = numero1 + numero2            # 15 + 4.5 = 19.5
-resta = numero1 - numero3           # 15 - 10 = 5
-multiplicacion = numero2 * numero3  # 4.5 * 10 = 45.0
-division = numero1 / numero3        # 15 / 10 = 1.5
-division_entera = numero1 // numero3  # 15 // 10 = 1
-modulo = numero1 % numero3             # 15 % 10 = 5
-potencia = numero3 ** 2                # 10 ** 2 = 100
+numero1 = 15     
+numero2 = 4.5     
+numero3 = 10     
+suma = numero1 + numero2          
+resta = numero1 - numero3        
+multiplicacion = numero2 * numero3 
+division = numero1 / numero3       
+division_entera = numero1 // numero3 
+modulo = numero1 % numero3          
+potencia = numero3 ** 2           
 print("=== CALCULADORA BÁSICA ===")
 print(f"Números: {numero1}, {numero2}, {numero3}")
 print(f"Suma: {numero1} + {numero2} = {suma}")
